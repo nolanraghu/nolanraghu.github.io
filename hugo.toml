@@ -1,0 +1,8 @@
+baseURL = 'https://nolanraghu.github.io/'
+languageCode = 'en-us'
+title = 'Nolan Raghu'
+theme = 'ananke'
+
+[params]
+  description = "Welcome to my portfolio"
+  author = "Nolan Raghu"
